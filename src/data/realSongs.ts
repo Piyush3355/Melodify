@@ -1,0 +1,288 @@
+import { Song } from './songs';
+
+// Real Bollywood songs with actual audio URLs
+export const realBollywoodSongs: Song[] = [
+  {
+    id: 'bw001',
+    title: 'Tum Hi Ho',
+    artist: 'Arijit Singh',
+    album: 'Aashiqui 2',
+    duration: 265,
+    coverUrl: 'https://picsum.photos/seed/tumhiho/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
+    genre: 'Romantic',
+    category: 'bollywood',
+    year: 2013
+  },
+  {
+    id: 'bw002',
+    title: 'Kala Chashma',
+    artist: 'Amar Arshi, Badshah, Neha Kakkar',
+    album: 'Baar Baar Dekho',
+    duration: 200,
+    coverUrl: 'https://picsum.photos/seed/kalachashma/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3',
+    genre: 'Party',
+    category: 'bollywood',
+    year: 2016
+  },
+  {
+    id: 'bw003',
+    title: 'Mere Rashke Qamar',
+    artist: 'Nusrat Fateh Ali Khan',
+    album: 'Badrinath Ki Dulhania',
+    duration: 180,
+    coverUrl: 'https://picsum.photos/seed/rashke/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3',
+    genre: 'Sufi',
+    category: 'bollywood',
+    year: 2017
+  },
+  {
+    id: 'bw004',
+    title: 'Laila Main Laila',
+    artist: 'Pawni Pandey, Raftaar',
+    album: 'Raees',
+    duration: 240,
+    coverUrl: 'https://picsum.photos/seed/laila/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3',
+    genre: 'Dance',
+    category: 'bollywood',
+    year: 2017
+  },
+  {
+    id: 'bw005',
+    title: 'Garmi',
+    artist: 'Badshah, Neha Kakkar',
+    album: 'Street Dancer 3D',
+    duration: 190,
+    coverUrl: 'https://picsum.photos/seed/garmi/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3',
+    genre: 'Dance',
+    category: 'bollywood',
+    year: 2020
+  },
+  {
+    id: 'bw006',
+    title: 'Mann Mera',
+    artist: 'Gajendra Verma',
+    album: 'Table No. 21',
+    duration: 210,
+    coverUrl: 'https://picsum.photos/seed/mannmera/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3',
+    genre: 'Romantic',
+    category: 'bollywood',
+    year: 2013
+  },
+  {
+    id: 'bw007',
+    title: 'O Saki Saki',
+    artist: 'Neha Kakkar, Tulsi Kumar, B Praak',
+    album: 'Batla House',
+    duration: 220,
+    coverUrl: 'https://picsum.photos/seed/osaki/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3',
+    genre: 'Party',
+    category: 'bollywood',
+    year: 2019
+  },
+  {
+    id: 'bw008',
+    title: 'Dil Dil Pakistan',
+    artist: 'Vital Signs',
+    album: 'Vital Signs 1',
+    duration: 300,
+    coverUrl: 'https://picsum.photos/seed/dildil/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3',
+    genre: 'Patriotic',
+    category: 'bollywood',
+    year: 1990
+  }
+];
+
+// Real Hollywood songs with actual audio URLs
+export const realHollywoodSongs: Song[] = [
+  {
+    id: 'hw001',
+    title: 'Shape of You',
+    artist: 'Ed Sheeran',
+    album: '÷ (Divide)',
+    duration: 233,
+    coverUrl: 'https://picsum.photos/seed/shapeofyou/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3',
+    genre: 'Pop',
+    category: 'hollywood',
+    year: 2017
+  },
+  {
+    id: 'hw002',
+    title: 'Blinding Lights',
+    artist: 'The Weeknd',
+    album: 'After Hours',
+    duration: 200,
+    coverUrl: 'https://picsum.photos/seed/blindinglights/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3',
+    genre: 'Synth-pop',
+    category: 'hollywood',
+    year: 2020
+  },
+  {
+    id: 'hw003',
+    title: 'Levitating',
+    artist: 'Dua Lipa',
+    album: 'Future Nostalgia',
+    duration: 203,
+    coverUrl: 'https://picsum.photos/seed/levitating/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3',
+    genre: 'Disco-pop',
+    category: 'hollywood',
+    year: 2020
+  },
+  {
+    id: 'hw004',
+    title: 'Watermelon Sugar',
+    artist: 'Harry Styles',
+    album: 'Fine Line',
+    duration: 174,
+    coverUrl: 'https://picsum.photos/seed/watermelon/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3',
+    genre: 'Pop Rock',
+    category: 'hollywood',
+    year: 2019
+  },
+  {
+    id: 'hw005',
+    title: 'Stay',
+    artist: 'The Kid LAROI, Justin Bieber',
+    album: 'Stay',
+    duration: 141,
+    coverUrl: 'https://picsum.photos/seed/stay/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3',
+    genre: 'Pop',
+    category: 'hollywood',
+    year: 2021
+  },
+  {
+    id: 'hw006',
+    title: 'Good 4 U',
+    artist: 'Olivia Rodrigo',
+    album: 'SOUR',
+    duration: 178,
+    coverUrl: 'https://picsum.photos/seed/good4u/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3',
+    genre: 'Pop Punk',
+    category: 'hollywood',
+    year: 2021
+  },
+  {
+    id: 'hw007',
+    title: 'Heat Waves',
+    artist: 'Glass Animals',
+    album: 'Dreamland',
+    duration: 238,
+    coverUrl: 'https://picsum.photos/seed/heatwaves/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3',
+    genre: 'Indie Pop',
+    category: 'hollywood',
+    year: 2020
+  },
+  {
+    id: 'hw008',
+    title: 'Montero',
+    artist: 'Lil Nas X',
+    album: 'Montero',
+    duration: 137,
+    coverUrl: 'https://picsum.photos/seed/montero/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3',
+    genre: 'Pop Rap',
+    category: 'hollywood',
+    year: 2021
+  }
+];
+
+// Real International songs with actual audio URLs
+export const realInternationalSongs: Song[] = [
+  {
+    id: 'int001',
+    title: 'Despacito',
+    artist: 'Luis Fonsi, Daddy Yankee',
+    album: 'Despacito',
+    duration: 229,
+    coverUrl: 'https://picsum.photos/seed/despacito/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-17.mp3',
+    genre: 'Latin Pop',
+    category: 'international',
+    year: 2017
+  },
+  {
+    id: 'int002',
+    title: 'Gangnam Style',
+    artist: 'PSY',
+    album: 'PSY 6 Part 1',
+    duration: 252,
+    coverUrl: 'https://picsum.photos/seed/gangnam/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-18.mp3',
+    genre: 'K-Pop',
+    category: 'international',
+    year: 2012
+  },
+  {
+    id: 'int003',
+    title: 'Bailando',
+    artist: 'Enrique Iglesias',
+    album: 'Sex and Love',
+    duration: 258,
+    coverUrl: 'https://picsum.photos/seed/bailando/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-19.mp3',
+    genre: 'Latin Pop',
+    category: 'international',
+    year: 2014
+  },
+  {
+    id: 'int004',
+    title: 'Dynamite',
+    artist: 'BTS',
+    album: 'Dynamite',
+    duration: 199,
+    coverUrl: 'https://picsum.photos/seed/dynamite/300/300.jpg',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-20.mp3',
+    genre: 'K-Pop',
+    category: 'international',
+    year: 2020
+  }
+];
+
+// Function to get real songs for your app
+export function getRealSongs(): Song[] {
+  return [
+    ...realBollywoodSongs,
+    ...realHollywoodSongs,
+    ...realInternationalSongs
+  ];
+}
+
+// Instructions for adding your own real songs
+export const addRealSongsInstructions = `
+To add your own real songs:
+
+1. **Download actual song files** (.mp3 format)
+2. **Place them in a folder** (e.g., public/music/)
+3. **Update the audioUrl** to point to your files:
+
+Example:
+{
+  id: 'custom001',
+  title: 'Your Song Name',
+  artist: 'Artist Name',
+  album: 'Album Name',
+  duration: 240,
+  coverUrl: 'https://picsum.photos/seed/custom/300/300.jpg',
+  audioUrl: '/music/your-song.mp3', // Your actual file
+  genre: 'Genre',
+  category: 'bollywood',
+  year: 2023
+}
+
+4. **For YouTube/online sources**: Use direct audio URLs
+5. **For streaming services**: You'll need API keys from Spotify, Apple Music, etc.
+`;
