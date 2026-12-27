@@ -171,8 +171,25 @@ const HomeView: React.FC = () => {
   };
 
   return (
-    <div className="p-8 space-y-10">
-      <section>
+    <div className="melodify-home p-8 space-y-10">
+      <section className="melodify-hero" aria-label="Melodify discovery">
+        <div className="melodify-hero-copy">
+          <span className="melodify-eyebrow"><span aria-hidden="true" /> MUSIC DISCOVERY</span>
+          <h1>Find your <span>frequency.</span></h1>
+          <p>Explore your playlists, discover your favorites and keep the rhythm going.</p>
+          <a href="#melodify-playlists" className="melodify-hero-link">Explore playlists <span aria-hidden="true">↘</span></a>
+        </div>
+        <div className="melodify-hero-visual" aria-hidden="true">
+          <div className="melodify-vinyl">
+            <div className="melodify-vinyl-disc" />
+            <div className="melodify-vinyl-label"><Music2 size={25} strokeWidth={1.8} /></div>
+          </div>
+          <div className="melodify-hero-orbit melodify-orbit-a" />
+          <div className="melodify-hero-orbit melodify-orbit-b" />
+          <div className="melodify-visual-caption">MELODIFY / SOUND IN MOTION</div>
+        </div>
+      </section>
+      <section id="melodify-playlists" className="melodify-reveal">
         <SectionHeader title="Your Playlists" />
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {state.playlists.map(pl => (
@@ -181,7 +198,7 @@ const HomeView: React.FC = () => {
         </div>
       </section>
 
-      <section>
+      <section className="melodify-reveal">
         <SectionHeader title="Recently Added" />
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {state.allSongs.slice(0, 4).map(song => (
@@ -190,7 +207,7 @@ const HomeView: React.FC = () => {
         </div>
       </section>
 
-      <section>
+      <section className="melodify-reveal">
         <SectionHeader title="All Songs" />
         <SongTableHeader />
         {state.allSongs.map((song, i) => (
@@ -465,7 +482,7 @@ const MainContent: React.FC = () => {
   };
 
   return (
-    <div className="flex-1 bg-zinc-950 overflow-y-auto">
+    <div className="melodify-scroll flex-1 bg-zinc-950 overflow-y-auto">
       {renderView()}
     </div>
   );
