@@ -40,9 +40,9 @@ const Player: React.FC = () => {
     : <Repeat size={16} className={state.repeatMode === 'all' ? 'text-green-400' : 'text-zinc-400'} />;
 
   return (
-    <div className="h-[88px] bg-zinc-900 border-t border-zinc-800 px-4 flex items-center flex-shrink-0">
+    <div className="melodify-player h-[88px] bg-zinc-900 border-t border-zinc-800 px-4 flex items-center flex-shrink-0">
       {/* Left — current song info */}
-      <div className="flex items-center gap-3 w-[30%] min-w-0">
+      <div className="melodify-player-track flex items-center gap-3 w-[30%] min-w-0">
         {state.currentSong ? (
           <>
             <img
@@ -72,8 +72,8 @@ const Player: React.FC = () => {
       </div>
 
       {/* Center — controls + progress */}
-      <div className="flex flex-col items-center gap-2 flex-1">
-        <div className="flex items-center gap-5">
+      <div className="melodify-player-controls flex flex-col items-center gap-2 flex-1">
+        <div className="melodify-player-buttons flex items-center gap-5">
           {/* Shuffle */}
           <button
             onClick={() => dispatch({ type: 'TOGGLE_SHUFFLE' })}
@@ -131,6 +131,7 @@ const Player: React.FC = () => {
             value={state.currentTime}
             onChange={handleSeek}
             className="flex-1 progress-bar h-1 rounded-full cursor-pointer"
+            aria-label="Playback position"
             style={{ '--progress': `${progress}%` } as React.CSSProperties}
           />
           <span className="text-xs text-zinc-400 w-9 tabular-nums">{formatTime(state.duration)}</span>
@@ -138,7 +139,7 @@ const Player: React.FC = () => {
       </div>
 
       {/* Right — volume */}
-      <div className="flex items-center gap-2 w-[30%] justify-end">
+      <div className="melodify-player-volume flex items-center gap-2 w-[30%] justify-end">
         <button
           onClick={() => dispatch({ type: 'SET_VOLUME', payload: state.volume > 0 ? 0 : 0.7 })}
           className="text-zinc-400 hover:text-white transition-colors"
@@ -154,6 +155,7 @@ const Player: React.FC = () => {
           value={state.volume}
           onChange={handleVolume}
           className="w-24 volume-bar h-1 rounded-full cursor-pointer"
+          aria-label="Volume"
           style={{ '--vol': `${volPct}%` } as React.CSSProperties}
         />
       </div>
